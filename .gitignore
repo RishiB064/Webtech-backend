@@ -1,0 +1,10 @@
+# Dependencies
+/node_modules
+
+# Secret Environment File
+.env
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
